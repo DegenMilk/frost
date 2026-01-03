@@ -1,0 +1,23 @@
+# Frost NFT Marketplace Contracts
+# List all contracts to be built by cargo odra build
+
+[[contracts]]
+fqn = "frost::frost_nft::FrostNft"
+
+[[contracts]]
+fqn = "frost::frost_marketplace::FrostMarketplace"
+
+[[contracts]]
+fqn = "frost::frost_auction::FrostAuction"
+
+# Localnet configuration (for local development)
+# [livenet]
+# chain_name = "casper-net-1"
+# node_address = "http://localhost:11101/rpc"
+# secret_key_path = "../../localnet/keys/faucet/secret_key.pem"
+
+# Testnet configuration (for hackathon deployment)
+[livenet]
+chain_name = "casper-test"
+node_address = "https://node.testnet.casper.network/rpc"
+secret_key_path = "../keys/test_secret_key.pem"
